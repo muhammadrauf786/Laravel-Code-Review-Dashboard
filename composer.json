@@ -1,0 +1,17 @@
+{
+    "name": "ai-developer/laravel-code-review-dashboard",
+    "description": "Laravel Code Review Dashboard",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^10.0 || ^11.0",
+        "laravel/socialite": "^5.0",
+        "openai-php/client": "^0.8"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
